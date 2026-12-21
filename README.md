@@ -1,4 +1,4 @@
-# Rodrigo Ernesto Hernández
+# Rodrigo Ernesto Hernandez
 
 **Business Intelligence, ERP & Data Systems (SAP, Odoo, SQL) | GIS & AI Automation | Finance Manager (F&I)**
 
